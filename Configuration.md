@@ -118,6 +118,11 @@ curl --location --request POST '{{cerebro-endpoint}}/v1/index/users' \
 }'
 ```
 
+You can also get back the stored configuration by using GET
+```
+curl --location --request GET 'http://localhost:9998/v1/index/users'
+```
+
 The configuration can be updated to add more fields or modify existing ones later using PATCH
 ```
 curl --location --request PATCH '{{cerebro-endpoint}}/v1/index/users' \
