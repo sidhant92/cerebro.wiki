@@ -5,16 +5,16 @@ The configuration is the first thing that you have to do to get started. Configu
 The configuration is divided into 3 parts:
 ## Index Settings
 Index Settings basically define core things about the index. This includes
-* Index Provider (Elastic Search is only supported for now)
+* Index Provider (`ELASTIC`) (Elastic Search is only supported for now)
 * No of shards (Cannot be changed later)
 * No of replicas (Can be changed later)
 
 ## Storage Settings
 Storage Settings basically defines the document. It tells data type for each field, whether that field is searchable or not, etc. This takes a list of FieldConfig. FieldConfig has the following properties:
 * Name
-* Data Type (STRING, INTEGER, BOOL, DECIMAL) (Cannot be changed later)
-* Container Data Type (PRIMITIVE, LISt) List is used for an array of values (Cannot be changed later)
-* Analyzer (Decides how the tokens are formed for this field) (Default is Standard which breaks on whitespace)
+* Data Type (`STRING`, `INTEGER`, `BOOL`, `DECIMAL`) (Cannot be changed later)
+* Container Data Type (`PRIMITIVE`, `LIST`) List is used for an array of values (Cannot be changed later)
+* Analyzer (`STANDARD`) (Decides how the tokens are formed for this field) (Default is Standard which breaks on whitespace)
 * Tokenize (whether you want to tokenize this field or not. should be false for keywords or URL's)
 * Searchable (whether you want to make this field searchable or not, if not it can only be retrieved)
 * Prefix Search enabled (Do you want to enable prefix search on this field, can be set only for String fields)
@@ -23,7 +23,7 @@ Storage Settings basically defines the document. It tells data type for each fie
 
 ## Search Settings
 Search Settings contains the following options:
-* Query Strategy (ALL_MATCH, ANY_MATCH, PREFIX_LAST) (Can be changed during query)
+* Query Strategy (`ALL_MATCH`, `ANY_MATCH`, `PREFIX_LAST`) (Can be changed during query)
 * Max Values per Facet (Default 100)
 
 
