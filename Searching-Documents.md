@@ -20,7 +20,11 @@ The documents can be searched by providing a search query. The Search API takes 
 * pageNo
 
 ```
-curl --location --request GET 'http://localhost:9998/v1/index/users/search?query=sid'
+curl --location --request POST 'http://localhost:9998/v1/index/users/search?query=first&geoQueryType=AROUND_RADIUS&per_page=10000' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+	"query": "sid"
+}'
 ```
 
 Response:
