@@ -34,36 +34,64 @@ Response:
     "next_page": false,
     "documents": [
         {
-            "address": {
-                "pincode": 160019,
-                "house_number": "232"
+            "source": {
+                "dummy": "zbc",
+                "_geo_location": [
+                    {
+                        "lon": 76.7891857,
+                        "lat": 30.7356786
+                    },
+                    {
+                        "lon": 76.7891857,
+                        "lat": 30.7356786
+                    }
+                ],
+                "address": {
+                    "pincode": 110019,
+                    "house_number": "232"
+                },
+                "name": "sidhant aggarwal",
+                "numbers": [
+                    12,
+                    14
+                ],
+                "age": 18,
+                "tags": [
+                    "first",
+                    "second"
+                ]
             },
-            "name": "Sid",
-            "numbers": [
-                12,
-                14
-            ],
-            "age": 54,
-            "tags": [
-                "third",
-                "fourth"
-            ]
+            "meta_data": {}
         },
         {
-            "address": {
-                "pincode": 160019,
-                "house_number": "232"
+            "source": {
+                "dummy": "abc",
+                "_geo_location": [
+                    {
+                        "lon": 76.7891857,
+                        "lat": 30.7356786
+                    },
+                    {
+                        "lon": 76.7891857,
+                        "lat": 30.7356786
+                    }
+                ],
+                "address": {
+                    "pincode": 110019,
+                    "house_number": "232"
+                },
+                "name": "sidhant aggarwal",
+                "numbers": [
+                    12,
+                    14
+                ],
+                "age": 18,
+                "tags": [
+                    "first",
+                    "second"
+                ]
             },
-            "name": "Sid",
-            "numbers": [
-                12,
-                14
-            ],
-            "age": 54,
-            "tags": [
-                "first",
-                "second"
-            ]
+            "meta_data": {}
         }
     ],
     "facets": null
