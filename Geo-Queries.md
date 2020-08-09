@@ -92,10 +92,10 @@ curl --location --request POST 'http://localhost:9998/v1/index/users/search' \
 --data-raw '{
 	"geo_query_type": "BOUNDING_BOX",
 	"bounding_box": {
-		"top_left_latitude": 30.712724,
-		"top_left_longitude": 76.805697,
-		"bottom_right_latitude": 30.692480,
-		"bottom_right_longitude": 76.855554	
+		"top_left_lat": 30.712724,
+		"top_left_lon": 76.805697,
+		"bottom_right_lat": 30.692480,
+		"bottom_right_lon": 76.855554	
 	}
 }'
 ```
